@@ -1,8 +1,10 @@
 # Ascension SMP resource pack
 
-Original pixel-art icons for the Ascension SMP server (Minecraft Java 1.21.10, pack_format 69).
+Pixel-art icons for the Ascension SMP server (Minecraft Java 1.21.10, pack_format 69).
 
-- ascension-resource-pack-1.0.0.zip: the pack. Served to players by the server on join.
-- ascension-resource-pack-1.0.0.zip.sha1: SHA-1 the game checks against.
+| Version | File | SHA-1 |
+|---|---|---|
+| 1.1.0 (current) | ascension-resource-pack-1.1.0.zip | 2b77aeebb4d46fb2b5c121c0f5fc00f5715b25fa |
+| 1.0.0 (superseded) | ascension-resource-pack-1.0.0.zip | 7223e488533989da3605b82381d828b554c991c0 |
 
-Built from the source in the Ascension server repository. The pack contains only textures, item models and pack.mcmeta. It has no code and no secrets.
+The server sends the current pack on join. The pack contains only textures, item models and pack.mcmeta. It has no code and no secrets.
